@@ -1,0 +1,82 @@
+order_id,customer_id,product_id,product_name,brand,price,order_date,est_delivery,actual_delivery,status,tracking_id,carrier,notes
+201,C001,P001,Nike Air Max 270,Nike,129.99,Apr 28 2026,May 8 2026,,In Transit,TRK00456789,FedEx,
+202,C001,P009,Sony WH-1000XM5,Sony,279.99,Apr 5 2026,Apr 12 2026,Apr 11 2026,Delivered,TRK00892341,UPS,
+203,C001,P042,Dyson V15 Detect,Dyson,649.99,Apr 15 2026,May 5 2026,,Delayed,TRK00723156,FedEx,Original ETA Apr 22 missed - rerouted via secondary hub
+204,C001,P034,KitchenAid Stand Mixer,KitchenAid,399.99,May 4 2026,May 12 2026,,Processing,TRK00301478,UPS,
+205,C001,P011,Samsung Galaxy S24,Samsung,799.99,Apr 30 2026,May 7 2026,,Out for Delivery,TRK00558934,USPS,
+206,C001,P026,Patagonia Nano Puff Jacket,Patagonia,199.99,Apr 22 2026,Apr 30 2026,,Cancelled,TRK00111222,DHL,Cancelled by customer
+207,C001,P036,Vitamix E310 Blender,Vitamix,349.99,Mar 28 2026,Apr 5 2026,Apr 4 2026,Returned,TRK00667788,FedEx,Returned for refund - blender motor issue
+208,C001,P002,Adidas Ultraboost 23,Adidas,189.99,Apr 1 2026,Apr 8 2026,Apr 7 2026,Delivered,TRK00445566,UPS,
+209,C001,P010,Apple AirPods Pro 2nd Gen,Apple,249.99,May 1 2026,May 9 2026,,In Transit,TRK00998877,FedEx,
+210,C001,P016,Fitbit Charge 6,Fitbit,159.99,Mar 25 2026,Apr 1 2026,Apr 1 2026,Delivered,TRK00334455,USPS,
+211,C001,P035,Instant Pot Duo 7-in-1,Instant Pot,99.99,May 5 2026,May 13 2026,,Processing,TRK00772211,UPS,
+212,C001,P025,North Face Puffer Jacket,North Face,229.99,Apr 27 2026,May 7 2026,,In Transit,TRK00614872,DHL,
+213,C001,P014,Nintendo Switch OLED,Nintendo,349.99,Mar 20 2026,Mar 27 2026,Mar 26 2026,Delivered,TRK00284917,FedEx,
+214,C001,P015,Kindle Paperwhite 11th Gen,Amazon,139.99,Apr 10 2026,May 10 2026,,Delayed,TRK00135792,USPS,Original ETA Apr 17 - delayed at sorting facility
+215,C001,P047,Theragun Prime,Therabody,299.99,May 2 2026,May 10 2026,,In Transit,TRK00867543,UPS,
+216,C001,P007,Hoka Clifton 9,Hoka,139.99,May 6 2026,May 14 2026,,Processing,TRK00509823,FedEx,
+217,C001,P013,Canon EOS R50,Canon,679.99,Mar 18 2026,Mar 25 2026,Mar 24 2026,Delivered,TRK00471236,DHL,
+218,C001,P037,Yeti Rambler 30oz Tumbler,Yeti,44.99,Apr 29 2026,May 7 2026,,Out for Delivery,TRK00829374,USPS,
+219,C001,P024,Levi 501 Original Jeans,Levis,89.99,Mar 30 2026,Apr 6 2026,Apr 5 2026,Returned,TRK00193847,UPS,Returned - size too small
+220,C001,P050,Garmin Forerunner 255,Garmin,349.99,Apr 30 2026,May 8 2026,,In Transit,TRK00623419,FedEx,
+221,C001,P012,Bose QuietComfort 45,Bose,329.99,May 7 2026,May 14 2026,,Processing,TRK88850547,FedEx,
+222,C001,P003,New Balance 990v6,New Balance,184.99,May 7 2026,May 14 2026,,Processing,TRK22874224,USPS,
+223,C002,P001,Nike Air Max 270,Nike,129.99,Apr 16 2026,Apr 24 2026,,In Transit,TRK03645529,UPS,
+224,C002,P006,Brooks Ghost 15,Brooks,139.99,May 3 2026,May 8 2026,May 7 2026,Delivered,TRK89517238,UPS,
+225,C002,P007,Hoka Clifton 9,Hoka,139.99,Apr 22 2026,Apr 29 2026,,Processing,TRK73020003,UPS,Awaiting fulfillment from warehouse
+226,C002,P035,Instant Pot Duo 7-in-1,Instant Pot,99.99,Apr 7 2026,Apr 13 2026,Apr 11 2026,Delivered,TRK44295262,FedEx,Signed for at reception
+227,C002,P040,Ninja Air Fryer 4qt,Ninja,99.99,Apr 12 2026,May 6 2026,,Delayed,TRK63620784,DHL,Original ETA missed - weather delay at sorting facility
+228,C002,P049,Hydro Flask 32oz,Hydro Flask,49.99,Apr 23 2026,May 5 2026,,Out for Delivery,TRK03497701,UPS,
+229,C003,P011,Samsung Galaxy S24,Samsung,799.99,Apr 4 2026,Apr 10 2026,Apr 10 2026,Delivered,TRK12785369,DHL,Signed for at reception
+230,C003,P018,Anker PowerCore 26800,Anker,59.99,Apr 27 2026,May 5 2026,,In Transit,TRK15074755,FedEx,Hub scan complete - arriving on schedule
+231,C003,P019,Logitech MX Master 3S,Logitech,99.99,May 6 2026,May 13 2026,,Cancelled,TRK00261095,USPS,Cancelled - payment authorization failed
+232,C003,P020,Dell 27 4K Monitor,Dell,549.99,Apr 20 2026,Apr 24 2026,,Out for Delivery,TRK84253183,FedEx,
+233,C003,P022,Jabra Evolve2 55,Jabra,449.99,Apr 26 2026,May 6 2026,,Processing,TRK42968565,DHL,
+234,C003,P017,GoPro Hero 12 Black,GoPro,399.99,Apr 16 2026,Apr 24 2026,Apr 24 2026,Delivered,TRK21697291,DHL,Signed for at reception
+235,C003,P010,Apple AirPods Pro 2nd Gen,Apple,249.99,Apr 15 2026,May 14 2026,,Delayed,TRK26989102,UPS,Original ETA missed - weather delay at sorting facility
+236,C004,P024,Levi 501 Original Jeans,Levis,89.99,Apr 14 2026,Apr 23 2026,Apr 21 2026,Delivered,TRK10207994,FedEx,Left at front door
+237,C004,P025,North Face Puffer Jacket,North Face,229.99,Apr 6 2026,Apr 13 2026,Apr 13 2026,Returned,TRK46129250,FedEx,Returned - size issue
+238,C004,P027,Champion Reverse Weave Hoodie,Champion,64.99,Apr 14 2026,Apr 20 2026,,In Transit,TRK24584569,FedEx,
+239,C004,P033,Smartwool Merino Socks 4-Pack,Smartwool,54.99,Apr 30 2026,May 7 2026,May 5 2026,Delivered,TRK48508076,DHL,
+240,C004,P044,Philips Hue Starter Kit,Philips,199.99,May 4 2026,May 8 2026,,Processing,TRK48276326,UPS,
+241,C004,P045,Nest Thermostat,Google,129.99,Apr 3 2026,Apr 22 2026,,Delayed,TRK46987307,FedEx,Carrier handoff delayed
+242,C005,P008,Timberland 6-Inch Boot,Timberland,198.99,Apr 16 2026,Apr 22 2026,,In Transit,TRK83686365,DHL,
+243,C005,P026,Patagonia Nano Puff Jacket,Patagonia,199.99,Apr 4 2026,Apr 13 2026,Apr 12 2026,Delivered,TRK77086670,DHL,
+244,C005,P032,Eddie Bauer Down Vest,Eddie Bauer,119.99,Apr 11 2026,Apr 21 2026,,Processing,TRK39723183,DHL,Awaiting fulfillment from warehouse
+245,C005,P017,GoPro Hero 12 Black,GoPro,399.99,Apr 29 2026,May 7 2026,May 6 2026,Delivered,TRK31586679,DHL,
+246,C005,P050,Garmin Forerunner 255,Garmin,349.99,May 4 2026,May 14 2026,,Out for Delivery,TRK56918720,USPS,Driver currently on route
+247,C005,P049,Hydro Flask 32oz,Hydro Flask,49.99,Apr 8 2026,Apr 16 2026,Apr 16 2026,Returned,TRK73495800,DHL,Returned - size issue
+248,C006,P034,KitchenAid Stand Mixer,KitchenAid,399.99,Apr 11 2026,Apr 23 2026,,Processing,TRK91403870,UPS,
+249,C006,P036,Vitamix E310 Blender,Vitamix,349.99,Apr 20 2026,Apr 30 2026,,In Transit,TRK71952276,USPS,Hub scan complete - arriving on schedule
+250,C006,P038,Cuisinart 12-Cup Coffee Maker,Cuisinart,79.99,Apr 13 2026,Apr 22 2026,Apr 22 2026,Delivered,TRK65030437,FedEx,Signed for at reception
+251,C006,P041,Lodge Cast Iron Skillet 12in,Lodge,49.99,Apr 9 2026,May 6 2026,,Delayed,TRK54143771,DHL,Carrier handoff delayed
+252,C006,P016,Fitbit Charge 6,Fitbit,159.99,May 6 2026,May 19 2026,May 18 2026,Delivered,TRK60058350,UPS,Signed for at reception
+253,C006,P037,Yeti Rambler 30oz Tumbler,Yeti,44.99,Apr 3 2026,Apr 15 2026,,Cancelled,TRK53695976,DHL,Cancelled - payment authorization failed
+254,C007,P014,Nintendo Switch OLED,Nintendo,349.99,Apr 14 2026,Apr 24 2026,Apr 23 2026,Delivered,TRK01646332,USPS,Left at front door
+255,C007,P012,Bose QuietComfort 45,Bose,329.99,May 4 2026,May 12 2026,,Out for Delivery,TRK21921026,USPS,
+256,C007,P009,Sony WH-1000XM5,Sony,279.99,Apr 6 2026,Apr 14 2026,,In Transit,TRK61231922,USPS,
+257,C007,P010,Apple AirPods Pro 2nd Gen,Apple,249.99,Apr 17 2026,Apr 28 2026,Apr 28 2026,Returned,TRK51091324,UPS,Returned - size issue
+258,C007,P019,Logitech MX Master 3S,Logitech,99.99,May 3 2026,May 8 2026,May 6 2026,Delivered,TRK10365260,UPS,Left at front door
+259,C007,P018,Anker PowerCore 26800,Anker,59.99,May 5 2026,May 15 2026,,Processing,TRK94579440,DHL,
+260,C008,P015,Kindle Paperwhite 11th Gen,Amazon,139.99,Apr 24 2026,Apr 30 2026,Apr 29 2026,Delivered,TRK08186424,DHL,Signed for at reception
+261,C008,P047,Theragun Prime,Therabody,299.99,Apr 10 2026,Apr 16 2026,,In Transit,TRK47346124,FedEx,
+262,C008,P048,Withings Body+ Scale,Withings,99.99,Apr 17 2026,Apr 29 2026,,Processing,TRK30879544,DHL,
+263,C008,P049,Hydro Flask 32oz,Hydro Flask,49.99,Apr 10 2026,Apr 20 2026,Apr 18 2026,Delivered,TRK72806685,USPS,Left at front door
+264,C008,P028,Columbia Fleece Jacket,Columbia,89.99,Apr 19 2026,Apr 29 2026,,Out for Delivery,TRK34833085,UPS,
+265,C008,P033,Smartwool Merino Socks 4-Pack,Smartwool,54.99,Apr 12 2026,May 4 2026,,Delayed,TRK19398618,USPS,Customs hold - rerouted via secondary carrier
+266,C009,P042,Dyson V15 Detect,Dyson,649.99,May 3 2026,May 13 2026,May 11 2026,Delivered,TRK03604825,FedEx,Signed for at reception
+267,C009,P043,Roomba j7+,iRobot,599.99,Apr 25 2026,May 15 2026,,Delayed,TRK71712030,FedEx,Customs hold - rerouted via secondary carrier
+268,C009,P046,Dyson Purifier Hot+Cool,Dyson,549.99,Apr 3 2026,Apr 15 2026,,Cancelled,TRK18579217,FedEx,Cancelled - payment authorization failed
+269,C009,P013,Canon EOS R50,Canon,679.99,May 5 2026,May 11 2026,,In Transit,TRK62483093,USPS,
+270,C009,P044,Philips Hue Starter Kit,Philips,199.99,Apr 26 2026,May 4 2026,May 4 2026,Delivered,TRK98008866,USPS,Signed for at reception
+271,C009,P020,Dell 27 4K Monitor,Dell,549.99,Apr 7 2026,Apr 20 2026,,Processing,TRK01279340,USPS,
+272,C010,P024,Levi 501 Original Jeans,Levis,89.99,Apr 7 2026,Apr 15 2026,,Processing,TRK13949020,DHL,
+273,C010,P029,Under Armour Tech Tee,Under Armour,29.99,Apr 25 2026,May 7 2026,May 5 2026,Delivered,TRK77745580,UPS,Signed for at reception
+274,C010,P030,Carhartt Beanie,Carhartt,19.99,Apr 28 2026,May 7 2026,,In Transit,TRK13379253,DHL,
+275,C010,P031,Hanes Crewneck 3-Pack,Hanes,34.99,Apr 30 2026,May 12 2026,May 10 2026,Returned,TRK80873976,USPS,Returned - size issue
+276,C010,P010,Apple AirPods Pro 2nd Gen,Apple,249.99,Apr 14 2026,Apr 20 2026,Apr 20 2026,Delivered,TRK10466682,USPS,Left at front door
+277,C010,P023,Tile Pro Tracker,Tile,34.99,May 2 2026,May 8 2026,,Out for Delivery,TRK85862298,FedEx,
+278,C010,P016,Fitbit Charge 6,Fitbit,159.99,Apr 19 2026,May 8 2026,,Delayed,TRK45024940,DHL,Original ETA missed - weather delay at sorting facility
+279,C011,P001,Nike Air Max 270,Nike,129.99,May 7 2026,May 14 2026,,Processing,TRK04705241,DHL,
+280,C011,P003,New Balance 990v6,New Balance,184.99,May 7 2026,May 14 2026,,Processing,TRK81158715,DHL,
+281,C011,P007,Hoka Clifton 9,Hoka,139.99,May 7 2026,May 14 2026,,Processing,TRK54204905,UPS,

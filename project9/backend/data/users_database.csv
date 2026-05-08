@@ -1,0 +1,12 @@
+customer_id,name,email,joined,tier
+C001,Akhil Reddy,akhil@example.com,2026-01-12,Member
+C002,Maya Patel,maya.patel@example.com,2026-01-19,Member
+C003,Daniel Chen,d.chen@example.com,2026-02-04,Member
+C004,Sophia Garcia,sophia.g@example.com,2026-02-11,Member
+C005,Liam O'Connor,liam.oc@example.com,2026-02-22,Member
+C006,Aisha Khan,aisha.k@example.com,2026-03-03,Member
+C007,Noah Williams,noah.w@example.com,2026-03-14,Member
+C008,Priya Iyer,priya.iyer@example.com,2026-03-26,Member
+C009,Ethan Rossi,ethan.r@example.com,2026-04-07,Member
+C010,Zara Ahmed,zara.a@example.com,2026-04-18,Member
+C011,Akki,akki@gmail.com,2026-05-07,Member

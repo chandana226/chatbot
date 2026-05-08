@@ -1,0 +1,51 @@
+product_id,name,brand,price,category,description,in_stock,image_url
+P001,Nike Air Max 270,Nike,129.99,Shoes,Lightweight running shoe with Air unit heel,true,https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop&auto=format&q=80
+P002,Adidas Ultraboost 23,Adidas,189.99,Shoes,Responsive running shoe with Boost midsole,true,https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400&h=400&fit=crop&auto=format&q=80
+P003,New Balance 990v6,New Balance,184.99,Shoes,Made in USA premium running shoe,true,https://images.unsplash.com/photo-1539185441755-769473a23570?w=400&h=400&fit=crop&auto=format&q=80
+P004,Converse Chuck Taylor All Star,Converse,64.99,Shoes,Classic canvas high top sneaker,true,https://images.unsplash.com/photo-1607522370275-f14206abe5d3?w=400&h=400&fit=crop&auto=format&q=80
+P005,Vans Old Skool,Vans,69.99,Shoes,Classic skate shoe with side stripe,true,https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400&h=400&fit=crop&auto=format&q=80
+P006,Brooks Ghost 15,Brooks,139.99,Shoes,Versatile everyday running shoe,true,https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=400&fit=crop&auto=format&q=80
+P007,Hoka Clifton 9,Hoka,139.99,Shoes,Maximum cushion road running shoe,true,https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=400&fit=crop&auto=format&q=80
+P008,Timberland 6-Inch Boot,Timberland,198.99,Shoes,Waterproof nubuck leather boot,true,https://images.unsplash.com/photo-1520639888713-7851133b1ed0?w=400&h=400&fit=crop&auto=format&q=80
+P009,Sony WH-1000XM5,Sony,279.99,Electronics,Industry-leading noise cancelling headphones,true,https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop&auto=format&q=80
+P010,Apple AirPods Pro 2nd Gen,Apple,249.99,Electronics,Active noise cancellation earbuds,true,https://images.unsplash.com/photo-1606220588913-b3aacb4d2f46?w=400&h=400&fit=crop&auto=format&q=80
+P011,Samsung Galaxy S24,Samsung,799.99,Electronics,Flagship Android smartphone,true,https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=400&fit=crop&auto=format&q=80
+P012,Bose QuietComfort 45,Bose,329.99,Electronics,Wireless Bluetooth headphones,true,https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&h=400&fit=crop&auto=format&q=80
+P013,Canon EOS R50,Canon,679.99,Electronics,24.2MP mirrorless camera,true,https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400&h=400&fit=crop&auto=format&q=80
+P014,Nintendo Switch OLED,Nintendo,349.99,Electronics,Gaming console with OLED screen,true,https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?w=400&h=400&fit=crop&auto=format&q=80
+P015,Kindle Paperwhite 11th Gen,Amazon,139.99,Electronics,6.8 inch display waterproof e-reader,true,https://images.unsplash.com/photo-1592434134753-a70baf7979d5?w=400&h=400&fit=crop&auto=format&q=80
+P016,Fitbit Charge 6,Fitbit,159.99,Electronics,Advanced fitness and health tracker,true,https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=400&h=400&fit=crop&auto=format&q=80
+P017,GoPro Hero 12 Black,GoPro,399.99,Electronics,5.3K waterproof action camera,true,https://images.unsplash.com/photo-1525857597365-5f6dbff2e36e?w=400&h=400&fit=crop&auto=format&q=80
+P018,Anker PowerCore 26800,Anker,59.99,Electronics,26800mAh portable charger,true,https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?w=400&h=400&fit=crop&auto=format&q=80
+P019,Logitech MX Master 3S,Logitech,99.99,Electronics,Advanced wireless mouse,true,https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=400&h=400&fit=crop&auto=format&q=80
+P020,Dell 27 4K Monitor,Dell,549.99,Electronics,27 inch IPS 4K USB-C monitor,true,https://images.unsplash.com/photo-1547119957-637f8679db1e?w=400&h=400&fit=crop&auto=format&q=80
+P021,Samsung T7 SSD 1TB,Samsung,89.99,Electronics,Portable solid state drive,true,https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&h=400&fit=crop&auto=format&q=80
+P022,Jabra Evolve2 55,Jabra,449.99,Electronics,Professional wireless headset,true,https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&h=400&fit=crop&auto=format&q=80
+P023,Tile Pro Tracker,Tile,34.99,Electronics,Bluetooth item finder,true,https://images.unsplash.com/photo-1568952433726-3896e3881c65?w=400&h=400&fit=crop&auto=format&q=80
+P024,Levi 501 Original Jeans,Levis,89.99,Clothing,Classic straight leg jeans,true,https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=400&fit=crop&auto=format&q=80
+P025,North Face Puffer Jacket,North Face,229.99,Clothing,550-fill down insulated jacket,true,https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=400&fit=crop&auto=format&q=80
+P026,Patagonia Nano Puff Jacket,Patagonia,199.99,Clothing,Lightweight insulated jacket,true,https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=400&fit=crop&auto=format&q=80
+P027,Champion Reverse Weave Hoodie,Champion,64.99,Clothing,Classic fleece pullover hoodie,true,https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=400&h=400&fit=crop&auto=format&q=80
+P028,Columbia Fleece Jacket,Columbia,89.99,Clothing,Steens Mountain full zip fleece,true,https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400&h=400&fit=crop&auto=format&q=80
+P029,Under Armour Tech Tee,Under Armour,29.99,Clothing,Loose fit training t-shirt,true,https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop&auto=format&q=80
+P030,Carhartt Beanie,Carhartt,19.99,Clothing,Acrylic watch hat,true,https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=400&fit=crop&auto=format&q=80
+P031,Hanes Crewneck 3-Pack,Hanes,34.99,Clothing,Comfort blend crewneck t-shirts,true,https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400&h=400&fit=crop&auto=format&q=80
+P032,Eddie Bauer Down Vest,Eddie Bauer,119.99,Clothing,650-fill power down vest,true,https://images.unsplash.com/photo-1548883354-94bcfe321cbb?w=400&h=400&fit=crop&auto=format&q=80
+P033,Smartwool Merino Socks 4-Pack,Smartwool,54.99,Clothing,Performance merino wool socks,true,https://images.unsplash.com/photo-1586350977771-b3b0abd50c82?w=400&h=400&fit=crop&auto=format&q=80
+P034,KitchenAid Stand Mixer,KitchenAid,399.99,Kitchen,5-quart tilt-head stand mixer,true,https://images.unsplash.com/photo-1578643463396-0997cb5328c1?w=400&h=400&fit=crop&auto=format&q=80
+P035,Instant Pot Duo 7-in-1,Instant Pot,99.99,Kitchen,6-quart multi-use pressure cooker,true,https://images.unsplash.com/photo-1585515320310-259814833e62?w=400&h=400&fit=crop&auto=format&q=80
+P036,Vitamix E310 Blender,Vitamix,349.99,Kitchen,Variable speed professional blender,true,https://images.unsplash.com/photo-1570222094114-d054a817e56b?w=400&h=400&fit=crop&auto=format&q=80
+P037,Yeti Rambler 30oz Tumbler,Yeti,44.99,Kitchen,Vacuum insulated stainless tumbler,true,https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=400&fit=crop&auto=format&q=80
+P038,Cuisinart 12-Cup Coffee Maker,Cuisinart,79.99,Kitchen,Programmable coffee maker,true,https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=400&fit=crop&auto=format&q=80
+P039,OXO Good Grips Pan Set,OXO,119.99,Kitchen,3-piece hard anodized cookware set,true,https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=400&fit=crop&auto=format&q=80
+P040,Ninja Air Fryer 4qt,Ninja,99.99,Kitchen,4-quart air fryer with 4-in-1 functions,true,https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=400&h=400&fit=crop&auto=format&q=80
+P041,Lodge Cast Iron Skillet 12in,Lodge,49.99,Kitchen,Pre-seasoned cast iron skillet,true,https://images.unsplash.com/photo-1574180566232-aaad1b5b8450?w=400&h=400&fit=crop&auto=format&q=80
+P042,Dyson V15 Detect,Dyson,649.99,Home,Cordless vacuum with laser dust detection,true,https://images.unsplash.com/photo-1581022295087-35e593704911?w=400&h=400&fit=crop&auto=format&q=80
+P043,Roomba j7+,iRobot,599.99,Home,Self-emptying robot vacuum,true,https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=400&h=400&fit=crop&auto=format&q=80
+P044,Philips Hue Starter Kit,Philips,199.99,Home,Smart LED bulb kit with hub,true,https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?w=400&h=400&fit=crop&auto=format&q=80
+P045,Nest Thermostat,Google,129.99,Home,Smart programmable thermostat,true,https://images.unsplash.com/photo-1558002038-1055907df827?w=400&h=400&fit=crop&auto=format&q=80
+P046,Dyson Purifier Hot+Cool,Dyson,549.99,Home,Air purifier heater and fan,true,https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=400&h=400&fit=crop&auto=format&q=80
+P047,Theragun Prime,Therabody,299.99,Health,Percussive therapy massage device,true,https://images.unsplash.com/photo-1620188467120-5042ed1eb5da?w=400&h=400&fit=crop&auto=format&q=80
+P048,Withings Body+ Scale,Withings,99.99,Health,Wi-Fi smart body composition scale,true,https://images.unsplash.com/photo-1593079831268-3381b0db4a77?w=400&h=400&fit=crop&auto=format&q=80
+P049,Hydro Flask 32oz,Hydro Flask,49.99,Health,Insulated stainless water bottle,true,https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=400&fit=crop&auto=format&q=80
+P050,Garmin Forerunner 255,Garmin,349.99,Health,GPS running smartwatch,true,https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=400&h=400&fit=crop&auto=format&q=80

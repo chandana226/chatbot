@@ -1,0 +1,21 @@
+order_id,customer_id,product_id,product_name,brand,price,order_date,est_delivery,actual_delivery,status,tracking_id,carrier,notes
+201,C001,P001,Nike Air Max 270,Nike,129.99,Apr 28 2026,May 8 2026,,In Transit,TRK00456789,FedEx,
+202,C001,P009,Sony WH-1000XM5,Sony,279.99,Apr 5 2026,Apr 12 2026,Apr 11 2026,Delivered,TRK00892341,UPS,
+203,C001,P042,Dyson V15 Detect,Dyson,649.99,Apr 15 2026,May 5 2026,,Delayed,TRK00723156,FedEx,Original ETA Apr 22 missed - rerouted via secondary hub
+204,C001,P034,KitchenAid Stand Mixer,KitchenAid,399.99,May 4 2026,May 12 2026,,Processing,TRK00301478,UPS,
+205,C001,P011,Samsung Galaxy S24,Samsung,799.99,Apr 30 2026,May 7 2026,,Out for Delivery,TRK00558934,USPS,
+206,C001,P026,Patagonia Nano Puff Jacket,Patagonia,199.99,Apr 22 2026,Apr 30 2026,,Cancelled,TRK00111222,DHL,Cancelled by customer
+207,C001,P036,Vitamix E310 Blender,Vitamix,349.99,Mar 28 2026,Apr 5 2026,Apr 4 2026,Returned,TRK00667788,FedEx,Returned for refund - blender motor issue
+208,C001,P002,Adidas Ultraboost 23,Adidas,189.99,Apr 1 2026,Apr 8 2026,Apr 7 2026,Delivered,TRK00445566,UPS,
+209,C001,P010,Apple AirPods Pro 2nd Gen,Apple,249.99,May 1 2026,May 9 2026,,In Transit,TRK00998877,FedEx,
+210,C001,P016,Fitbit Charge 6,Fitbit,159.99,Mar 25 2026,Apr 1 2026,Apr 1 2026,Delivered,TRK00334455,USPS,
+211,C001,P035,Instant Pot Duo 7-in-1,Instant Pot,99.99,May 5 2026,May 13 2026,,Processing,TRK00772211,UPS,
+212,C001,P025,North Face Puffer Jacket,North Face,229.99,Apr 27 2026,May 7 2026,,In Transit,TRK00614872,DHL,
+213,C001,P014,Nintendo Switch OLED,Nintendo,349.99,Mar 20 2026,Mar 27 2026,Mar 26 2026,Delivered,TRK00284917,FedEx,
+214,C001,P015,Kindle Paperwhite 11th Gen,Amazon,139.99,Apr 10 2026,May 10 2026,,Delayed,TRK00135792,USPS,Original ETA Apr 17 - delayed at sorting facility
+215,C001,P047,Theragun Prime,Therabody,299.99,May 2 2026,May 10 2026,,In Transit,TRK00867543,UPS,
+216,C001,P007,Hoka Clifton 9,Hoka,139.99,May 6 2026,May 14 2026,,Processing,TRK00509823,FedEx,
+217,C001,P013,Canon EOS R50,Canon,679.99,Mar 18 2026,Mar 25 2026,Mar 24 2026,Delivered,TRK00471236,DHL,
+218,C001,P037,Yeti Rambler 30oz Tumbler,Yeti,44.99,Apr 29 2026,May 7 2026,,Out for Delivery,TRK00829374,USPS,
+219,C001,P024,Levi 501 Original Jeans,Levis,89.99,Mar 30 2026,Apr 6 2026,Apr 5 2026,Returned,TRK00193847,UPS,Returned - size too small
+220,C001,P050,Garmin Forerunner 255,Garmin,349.99,Apr 30 2026,May 8 2026,,In Transit,TRK00623419,FedEx,

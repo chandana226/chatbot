@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import sys; print\\(sys.version_info\\)\")",
+      "Read(//opt/homebrew/bin/**)",
+      "Bash(/opt/homebrew/bin/python3.11 -m venv .venv)",
+      "Bash(.venv/bin/pip install *)",
+      "Bash(.venv/bin/python order_lookup.py)",
+      "Bash(.venv/bin/python *)",
+      "Bash(.venv/bin/uvicorn main:app --port 8000 --log-level warning)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(curl -s http://localhost:8000/products)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('products:', len\\(d\\), '/ first:', d[0]['name']\\)\")",
+      "Bash(curl -s http://localhost:8000/orders/C001)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('orders:', len\\(d\\), '/ statuses:', sorted\\(set\\(o['status'] for o in d\\)\\)\\)\")",
+      "Bash(curl -s -X POST http://localhost:8000/orders -H \"Content-Type: application/json\" -d '{\"customer_id\":\"C001\",\"product_id\":\"P003\"}')",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s -w \"\\\\n[HTTP %{http_code}]\\\\n\" -X POST http://localhost:8000/chat -H \"Content-Type: application/json\" -d '{\"text\":\"where is order 201\",\"history\":[],\"customer_id\":\"C001\"}')",
+      "Bash(pkill -f \"uvicorn main:app\")",
+      "Bash(curl -s -X POST http://localhost:8000/chat -H \"Content-Type: application/json\" -d '{\"text\":\"Where is my order 201?\",\"history\":[],\"customer_id\":\"C001\"}')",
+      "Bash(curl *)",
+      "Skill(claude-api)",
+      "Bash(chmod +x /Users/akhil/Desktop/Final_project/project9/scripts/reset_orders.sh)",
+      "Bash(/Users/akhil/Desktop/Final_project/project9/scripts/reset_orders.sh)",
+      "Bash(python3 -c \"import sys,json; print\\(f'{len\\(json.load\\(sys.stdin\\)\\)} orders'\\)\")",
+      "Skill(update-config)",
+      "Read(//Users/akhil/.claude/**)",
+      "Read(//tmp/**)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
